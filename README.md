@@ -101,6 +101,12 @@ python illumio_to_fortigate_rsso.py \
     --rsso-group     Illumio_Web_Prod
 ```
 
+## CLI Json formatting
+
+```bash
+If/when you use the cURL command, use '|python3 -m json.tool' for better formatting. IE piping the cURL command output into the json.tool for readability.
+```
+
 ### All arguments
 
 #### Illumio PCE
