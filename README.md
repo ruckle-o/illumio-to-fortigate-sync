@@ -1,4 +1,4 @@
-# illumio-to-fortigate-sync
+# illumio-to-fortigate-rsso
 
 Synchronises Illumio PCE workloads into a FortiGate firewall authentication table using **RADIUS Single Sign-On (RSSO)**. Workloads are filtered by Illumio labels and injected as dynamic logon sessions via RADIUS Accounting packets — no static address book entries, no FSSO connector, no LDAP server required.
 
