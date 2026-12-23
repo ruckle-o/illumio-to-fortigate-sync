@@ -195,4 +195,4 @@ illumio-fortigate-rsso/
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+GPL 3.0 License. See the license file
